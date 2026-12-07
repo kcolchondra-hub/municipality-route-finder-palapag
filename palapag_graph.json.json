@@ -1,0 +1,97 @@
+{
+  "municipality": "Palapag, Northern Samar",
+  "description": "Simplified town and road network graph for BFS and DFS pathfinding.",
+  "nodes": {
+    "N01": "Municipality of Palapag (National Highway)",
+    "N02": "Palapag People's Center Complex",
+    "N03": "Palapag Old Market",
+    "N04": "Town Plaza Junction",
+    "N05": "Rizal Street Corner",
+    "N06": "Coastal Pier / Seawall",
+    "N07": "Central Elementary Area",
+    "N08": "Secondary School Junction",
+    "N09": "Barangay Hall Crossing",
+    "N10": "Health Center / Clinic",
+    "N11": "North Highway Bridge",
+    "N12": "South Market Road",
+    "N13": "Poblacion East Junction",
+    "N14": "Poblacion West Junction",
+    "N15": "Riverbank Footpath",
+    "N16": "Flooded / Blocked Outpost (Unreachable Test)"
+  },
+  "edges": {
+    "N01": [
+      "N04",
+      "N11",
+      "N12"
+    ],
+    "N02": [
+      "N03",
+      "N04",
+      "N07"
+    ],
+    "N03": [
+      "N02",
+      "N05",
+      "N12"
+    ],
+    "N04": [
+      "N01",
+      "N02",
+      "N05",
+      "N13"
+    ],
+    "N05": [
+      "N03",
+      "N04",
+      "N06",
+      "N14"
+    ],
+    "N06": [
+      "N05",
+      "N15"
+    ],
+    "N07": [
+      "N02",
+      "N08",
+      "N13"
+    ],
+    "N08": [
+      "N07",
+      "N09"
+    ],
+    "N09": [
+      "N08",
+      "N10",
+      "N11"
+    ],
+    "N10": [
+      "N09",
+      "N14"
+    ],
+    "N11": [
+      "N01",
+      "N09"
+    ],
+    "N12": [
+      "N01",
+      "N03",
+      "N14"
+    ],
+    "N13": [
+      "N04",
+      "N07",
+      "N15"
+    ],
+    "N14": [
+      "N05",
+      "N10",
+      "N12"
+    ],
+    "N15": [
+      "N06",
+      "N13"
+    ],
+    "N16": []
+  }
+}
